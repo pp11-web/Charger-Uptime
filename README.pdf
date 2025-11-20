@@ -1,0 +1,48 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 720 >>
+stream
+BT
+/F1 12 Tf
+1 0 0 1 72 760 Tm (Charger Uptime Calculator) Tj
+1 0 0 1 72 744 Tm () Tj
+1 0 0 1 72 728 Tm (Requirements:) Tj
+1 0 0 1 72 712 Tm (- Python 3.8+ \(no external packages\)) Tj
+1 0 0 1 72 696 Tm () Tj
+1 0 0 1 72 680 Tm (Run:) Tj
+1 0 0 1 72 664 Tm (python3 main.py <path-to-input>) Tj
+1 0 0 1 72 648 Tm () Tj
+1 0 0 1 72 632 Tm (Samples:) Tj
+1 0 0 1 72 616 Tm (python3 main.py input_1.txt  # expect 0 100 / 1 0 / 2 75) Tj
+1 0 0 1 72 600 Tm (python3 main.py input_2.txt  # expect 0 66 / 1 100) Tj
+1 0 0 1 72 584 Tm () Tj
+1 0 0 1 72 568 Tm (Behavior:) Tj
+1 0 0 1 72 552 Tm (- Prints station id and uptime percent to stdout) Tj
+1 0 0 1 72 536 Tm (- Prints ERROR to stdout on invalid input and reason to stderr) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Name /F1 >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001011 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1091
+%%EOF
